@@ -67,8 +67,8 @@ td
 
 编号 | 分类 | 微服务/组件名称 | 作用 | 技术栈 | 负责人 | 开发成员
 -- | -- | -- | -- | -- | -- | --
-1 | 业务模块 | 文件管理系统 | 文件管理 | 图像识别 | Achilles | 
-2 | 业务模块 | 客户管理系统 | 客户管理 | Redis、MySQL、Sharding Sphere | Chasel/Achilles | 
+1 | 业务模块 | 文件管理系统 | 文件管理 | 图像识别 | Achilles | Sheng
+2 | 业务模块 | 客户管理系统 | 客户管理 | Redis、MySQL、Sharding Sphere | Chasel/Achilles | Chun/Sheng
 3 | 业务模块 | 数据可视化服务 | 数据仓库计算结果可视化 |  | Edward | 
 4 | 大数据模块 | 文件存储系统 | 支持文件管理系统 | Hadoop | Chasel | 
 5 | 大数据模块 | Elastic Search服务 | 支持客户管理系统 | ElasticSearch + Kafka | Chasel/Achilles | 
